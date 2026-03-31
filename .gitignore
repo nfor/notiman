@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+client/node_modules/
+client/build/
+.DS_Store
+npm-debug.log
+yarn-error.log
+*.swp
+*.swo
+.vscode/
+.idea/
