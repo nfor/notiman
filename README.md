@@ -1,6 +1,6 @@
 # Notiman - SMS & WhatsApp Messaging App
 
-A full-stack web application for sending personalized SMS and WhatsApp messages to multiple customers using Twilio.
+A full-stack web application for sending personalized SMS and WhatsApp messages to multiple customers using Twilio. and talk afrika
 
 ## Features
 
